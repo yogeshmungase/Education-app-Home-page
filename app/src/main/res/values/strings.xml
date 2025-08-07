@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">edutech</string>
+    <string name="title_home">Home</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_notifications">Notifications</string>
+    <string name="title_courses">Courses</string>
+    <string name="title_login">Login</string>
+    <string name="title_register">Register</string>
+    <string name="title_forgot_password">Forgot Password</string>
+    <string name="title_reset_password">Reset Password</string>
+    <string name="title_profile">Profile</string>
+    <string name="title_edit_profile">Edit Profile</string>
+    <string name="title_change_password">Change Password</string>
+    <string name="otherView">Other View</string>
+    <string name="mon">Mon</string>
+    <string name="tue">Tue</string>
+    <string name="wed">Wed</string>
+    <string name="thu">Thu</string>
+    <string name="fri">Fri</string>
+    <string name="sat">Sat</string>
+    <string name="sun">Sun</string>
+    <string name="promo_image">Sample Promo Image"</string>
+    <string name="profile_image">Sample Profile Image"</string>
+    <string name="opt">Opt</string>
+    <string name="hello_yogesh">Hello Yogesh 👋</string>
+    <string name="welcome_to_edutech">Welcome to EduTech</string>
+    <string name="daily_streak">Daily Streak</string>
+    <string name="interesting_promo">Interesting Promo</string>
+    <string name="course_category">Course Category    </string>
+    <string name="view_all">View All</string>
+    <string name="get_reward">Get Reward</string>
+
+</resources>
